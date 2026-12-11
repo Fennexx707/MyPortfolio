@@ -35,6 +35,11 @@ export default function Home() {
         <h2>My mission</h2>
         <blockquote className="mission">{missionStatement}</blockquote>
       </section>
+
+      <section className="section narrow">
+        <h2>Latest update</h2>
+        <p>My portfolio is now tested with Vitest and Cypress and deployed on Render with automatic CI/CD.</p>
+      </section>
     </>
   )
 }
