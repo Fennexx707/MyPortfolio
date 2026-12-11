@@ -15,7 +15,7 @@ export default function About() {
       <div className="about-layout">
         <img
           className="portrait"
-          src="/images/picture.png"
+          src="/images/picture.webp"
           alt={`Portrait of ${ownerInfo.legalName}`}
           width="280"
           height="320"

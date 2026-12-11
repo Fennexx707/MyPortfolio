@@ -146,3 +146,4 @@ img { max-width: 100%; height: auto; display: block; }
 .button:disabled { opacity: 0.6; cursor: not-allowed; }
 .nav-signout { background: none; border: 1px solid var(--line); border-radius: 6px; padding: 0.5rem 0.8rem; font: inherit; font-weight: 500; color: var(--ink); cursor: pointer; }
 .nav-signout:hover { background: var(--mint); }
+.loading { text-align: center; padding: 3rem 1rem; color: var(--ink); }

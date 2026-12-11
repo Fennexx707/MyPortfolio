@@ -17,7 +17,7 @@ export default function Services() {
       <div className="service-grid">
         {serviceList.map((service) => (
           <article className="service-card" key={service.title}>
-            <img src={service.image} alt={service.imageAlt} width="96" height="96" />
+            <img src={service.image} alt={service.imageAlt} width="96" height="96" loading="lazy" decoding="async" />
             <h2>{service.title}</h2>
             <p>{service.description}</p>
           </article>
